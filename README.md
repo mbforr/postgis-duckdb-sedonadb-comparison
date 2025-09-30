@@ -1,6 +1,6 @@
 # SedonaDB vs DuckDB vs PostGIS — Spatial Query Benchmark
 
-This repository compares spatial query performance and developer experience across **[SedonaDB](https://sedona.apache.org/)**, **[DuckDB](https://duckdb.org/)**, and **[PostGIS](https://postgis.net/)**.
+This repository compares spatial query performance and developer experience across **[SedonaDB](https://sedona.apache.org/sedonadb/latest/)**, **[DuckDB](https://duckdb.org/)**, and **[PostGIS](https://postgis.net/)**.
 
 The goal is to help geospatial engineers and analysts understand trade-offs between these systems when working with medium to large spatial datasets.
 
